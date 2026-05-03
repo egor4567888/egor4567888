@@ -45,7 +45,7 @@ GitHub распознаёт совпадение имени репо с логи
 | [Notes](https://github.com/egor4567888/Notes) | Fullstack веб-приложение для совместного редактирования заметок: JWT-аутентификация, real-time-синхронизация через WebSocket. | Spring Boot, React, WebSocket, PostgreSQL |
 | [weyland-command-service](https://github.com/egor4567888/springBoot) | Сервис с очередью команд по приоритетам, AOP-аудитом запросов, GlobalExceptionHandler, юнит- и интеграционными тестами. | Spring Boot, Spring Data JPA, JUnit, Mockito |
 | [weather-kafka-pipeline](https://github.com/egor4567888/kafka) | Producer/Consumer-пайплайн на Spring для Apache Kafka. | Spring Boot, Apache Kafka |
-| [jwt-signing-demo](https://github.com/egor4567888/JWS-JWE) | Демо подписи и шифрования JWT (JWS/JWE) через RSA-ключи. | Spring Boot, Spring Security, JJWT |
+| [jwt-signing-demo](https://github.com/egor4567888/jwt-signing-demo) | Демо подписи и шифрования JWT (JWS/JWE) через RSA-ключи. | Spring Boot, Spring Security, JJWT |
 
 ---
 
